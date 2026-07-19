@@ -1,0 +1,950 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3b8e2d58-659c-4272-b234-bb37ffa8ac83")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 176.53 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28034abf-2354-4abe-a7d8-5595d580b4dc")
+	)
+	(junction
+		(at 124.46 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39ec72b1-3ab2-4e1f-b7c8-af836af90c5f")
+	)
+	(junction
+		(at 124.46 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f47ed0d-704b-48fd-b66a-0085c3510443")
+	)
+	(wire
+		(pts
+			(xy 121.92 142.24) (xy 121.92 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "071dfa1a-f1a3-4f41-826d-71a4da92fe25")
+	)
+	(wire
+		(pts
+			(xy 176.53 54.61) (xy 176.53 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b2232eb-1b36-4efb-9e3e-a74ebf3a3ddf")
+	)
+	(wire
+		(pts
+			(xy 124.46 60.96) (xy 124.46 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14f933c9-9aec-4ded-9a5c-6694f3e9385f")
+	)
+	(wire
+		(pts
+			(xy 110.49 133.35) (xy 135.89 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15cb5265-101f-4960-a066-eb4c2de8df8f")
+	)
+	(wire
+		(pts
+			(xy 137.16 92.71) (xy 124.46 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a47cea6-e6a2-4d52-9e3b-03780142cbc5")
+	)
+	(wire
+		(pts
+			(xy 135.89 125.73) (xy 133.35 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d068de1-b9b0-4437-bcee-42e0c5a53458")
+	)
+	(wire
+		(pts
+			(xy 133.35 125.73) (xy 133.35 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dea9923-07e8-40da-a16b-4cd4e0a94f96")
+	)
+	(wire
+		(pts
+			(xy 133.35 97.79) (xy 137.16 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2133ff83-79f8-443d-9e41-44924c7ee920")
+	)
+	(wire
+		(pts
+			(xy 124.46 43.18) (xy 124.46 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2feea066-9b51-48ab-8304-d9a7f357aadb")
+	)
+	(wire
+		(pts
+			(xy 180.34 66.04) (xy 180.34 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "330c07a0-66a4-4f44-bd9b-815759b993fa")
+	)
+	(wire
+		(pts
+			(xy 176.53 43.18) (xy 176.53 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3895250f-f77a-41c3-8855-932b329a921a")
+	)
+	(wire
+		(pts
+			(xy 115.57 60.96) (xy 115.57 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54ef8861-5a60-4822-bd1c-135d53bba064")
+	)
+	(wire
+		(pts
+			(xy 135.89 129.54) (xy 115.57 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55b883fa-d3ff-4df9-a5b6-0c423539d63a")
+	)
+	(wire
+		(pts
+			(xy 104.14 55.88) (xy 135.89 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f3b27dc-4733-4a20-bf00-896efc0ffa0e")
+	)
+	(wire
+		(pts
+			(xy 189.23 66.04) (xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "734e5893-cdfd-495f-b8e6-59b4df989b22")
+	)
+	(wire
+		(pts
+			(xy 171.45 62.23) (xy 189.23 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c1b81b0-917b-4792-a4c4-950570234abc")
+	)
+	(wire
+		(pts
+			(xy 124.46 60.96) (xy 135.89 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c5505e9-c8e8-4028-aefd-d419f009682f")
+	)
+	(wire
+		(pts
+			(xy 121.92 142.24) (xy 172.72 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8161497f-55b6-4a24-9b4e-6544a481b0b3")
+	)
+	(wire
+		(pts
+			(xy 124.46 43.18) (xy 176.53 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ee93b5-c118-42b3-8721-d9059013a538")
+	)
+	(wire
+		(pts
+			(xy 176.53 54.61) (xy 189.23 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c7fe12-9402-41e8-85ee-fab667472c2e")
+	)
+	(wire
+		(pts
+			(xy 110.49 135.89) (xy 121.92 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9244b973-d50b-44fa-88e4-b1b75b6add3c")
+	)
+	(wire
+		(pts
+			(xy 110.49 130.81) (xy 124.46 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c869a62-7808-41f9-9c7d-2e56947eac7a")
+	)
+	(wire
+		(pts
+			(xy 167.64 113.03) (xy 184.15 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2e4b3fc-022b-4841-a7d4-db62fe7dcbcb")
+	)
+	(wire
+		(pts
+			(xy 184.15 109.22) (xy 176.53 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a33c8020-5833-4cae-9800-1e57d88146c0")
+	)
+	(wire
+		(pts
+			(xy 172.72 138.43) (xy 167.64 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2e8cfd-f0e6-41ee-8e40-dfea0155a8cb")
+	)
+	(wire
+		(pts
+			(xy 163.83 58.42) (xy 189.23 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9d9ca0-222a-432b-9983-f45dd72551a5")
+	)
+	(wire
+		(pts
+			(xy 124.46 92.71) (xy 124.46 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b19985cb-3a95-4341-86d1-b005b5049ce8")
+	)
+	(wire
+		(pts
+			(xy 167.64 138.43) (xy 167.64 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b75aab9c-c120-4660-9eab-4e00e77b7ab2")
+	)
+	(wire
+		(pts
+			(xy 104.14 60.96) (xy 115.57 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdb6ddf2-c19f-45fa-b8d5-3999c112d863")
+	)
+	(wire
+		(pts
+			(xy 162.56 95.25) (xy 171.45 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f1a6db-2492-42a8-bd8a-bc758509c2d8")
+	)
+	(wire
+		(pts
+			(xy 171.45 62.23) (xy 171.45 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6217e2a-1b21-42bc-a41f-545263ccc161")
+	)
+	(wire
+		(pts
+			(xy 180.34 105.41) (xy 184.15 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eee89621-6744-4eca-a520-7a7559a9fa44")
+	)
+	(sheet
+		(at 135.89 122.555)
+		(size 20.955 14.605)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1465906a-49d7-47f5-b723-61961a182e9a")
+		(property "Sheetname" "TUNING_BIAS"
+			(at 135.89 121.8434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TUNING_BIAS.kicad_sch"
+			(at 135.89 137.7446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_Clean" input
+			(at 135.89 133.35 180)
+			(uuid "c907995c-2298-4685-abf3-01f202ca78c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LO_TUNE" output
+			(at 135.89 125.73 180)
+			(uuid "df8436d0-7ff2-42e5-b268-1e1aeeb9b0eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TUNE" output
+			(at 135.89 129.54 180)
+			(uuid "adc2ccf4-62da-4cc4-9427-6ecac7547c1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 102.87)
+		(size 19.05 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2298bbfa-029d-4ab5-bfd2-1877508c8b50")
+		(property "Sheetname" "IF_DET_IC"
+			(at 184.15 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IF_DET_IC.kicad_sch"
+			(at 184.15 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IF_10M7_RAW" input
+			(at 184.15 105.41 180)
+			(uuid "d65baf32-8273-4b71-a912-51086cac52d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AF_OUT" output
+			(at 184.15 113.03 180)
+			(uuid "d8e05516-a79b-46ad-aec3-47f20f8106f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_SubClean" input
+			(at 184.15 109.22 180)
+			(uuid "de88cc9c-98c5-4243-a409-a105f05206d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 90.805 127)
+		(size 19.685 13.335)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2cd15e33-96f2-435f-b7b8-1fd12b277d75")
+		(property "Sheetname" "POWER"
+			(at 90.805 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 90.805 140.9196 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_Power" output
+			(at 110.49 135.89 0)
+			(uuid "1a7e4033-7f03-42fa-b049-b331429175ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Clean" output
+			(at 110.49 133.35 0)
+			(uuid "f8e249bd-a4a9-4473-aa72-c492c93010e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_SubClean" output
+			(at 110.49 130.81 0)
+			(uuid "cf6da215-4872-4655-9fc7-3aff0a7aeab0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 172.72 135.255)
+		(size 15.24 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "abee60c8-6312-493a-b268-8603c06d339e")
+		(property "Sheetname" "AUDIO_AMP"
+			(at 172.72 134.5434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AUDIO_AMP.kicad_sch"
+			(at 172.72 145.9996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_Power" input
+			(at 172.72 142.24 180)
+			(uuid "eb079027-90a4-4e68-ad0e-bc32eaf0640d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AF_OUT" input
+			(at 172.72 138.43 180)
+			(uuid "cd2e59aa-ffd4-4f6a-8fec-f99965cabb6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 189.23 50.165)
+		(size 19.05 19.685)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b3bcc3ba-a8c5-41ef-9bfb-064f85326f86")
+		(property "Sheetname" "MIXER_IF"
+			(at 189.23 49.4534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MIXER_IF.kicad_sch"
+			(at 189.23 70.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LO_OUT" input
+			(at 189.23 62.23 180)
+			(uuid "cea46a10-5fbf-4f9d-99fb-03aa847537db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IF_10M7_RAW" output
+			(at 189.23 66.04 180)
+			(uuid "85718083-28a4-4228-b602-2f64da98ca77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_OUT" input
+			(at 189.23 58.42 180)
+			(uuid "ddee14c3-7be6-4c15-a46c-27d49106ea7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_SubClean" input
+			(at 189.23 54.61 180)
+			(uuid "8ecdda4c-fdb3-48df-b6ae-033eadda66fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 80.01 52.705)
+		(size 24.13 10.795)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c0c052e3-ad7a-4868-85b1-b0f7daa6751a")
+		(property "Sheetname" "ANT_RF"
+			(at 80.01 51.9934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ANT_RF.kicad_sch"
+			(at 80.01 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_TUNE" input
+			(at 104.14 60.96 0)
+			(uuid "fea0d59e-2154-4019-b453-33b2d04d393b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_TUNED" output
+			(at 104.14 55.88 0)
+			(uuid "6eca036b-7835-4aeb-9160-b7f19b0c3cc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 52.705)
+		(size 27.94 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "eea77b22-7884-49f2-92e4-9b59b1bad0d4")
+		(property "Sheetname" "RF_AMP"
+			(at 135.89 51.9934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RF_AMP.kicad_sch"
+			(at 135.89 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 163.83 58.42 0)
+			(uuid "18ecea55-ea52-42c0-8dd7-d31d22f52901")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_TUNED" input
+			(at 135.89 55.88 180)
+			(uuid "d296b13b-da95-4101-ab47-cd74c98a62c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_SubClean" input
+			(at 135.89 60.96 180)
+			(uuid "13241bfa-3bf7-4d6f-8d0b-64d52254e3ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 137.16 88.9)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f58cc004-6500-4336-846c-ae254ea00569")
+		(property "Sheetname" "LO_OSC"
+			(at 137.16 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LO_OSC.kicad_sch"
+			(at 137.16 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LO_TUNE" input
+			(at 137.16 97.79 180)
+			(uuid "c08850cb-11f5-4f1c-a90e-e47ebc077438")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LO_OUT" output
+			(at 162.56 95.25 0)
+			(uuid "8814dff1-039b-4d64-81ad-75a8c103bd50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_SubClean" input
+			(at 137.16 92.71 180)
+			(uuid "0fd64b0a-3062-4180-ac2e-19e53b30d5be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

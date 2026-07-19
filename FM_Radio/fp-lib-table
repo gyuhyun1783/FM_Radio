@@ -1,0 +1,12 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "NJM2549PB2-TE2") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/ul_NJM2549RB2-TE2/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "BFS17NTA") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/BFS17NTA/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "NJM2549RB2") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/ul_NJM2549RB2-TE2/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "TPS7A4901DGNR") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/TPS7A4901DGNR (1)") (options "") (descr ""))
+	(lib (name "SMV1801-079LF") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/SMV1801-079LF") (options "") (descr ""))
+	(lib (name "SRP4020TA_100M") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/SRP4020TA_100M (1)") (options "") (descr ""))
+	(lib (name "WBC1_1TL") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/ul_WBC1-1TL/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "PTV09A-4020S-A104") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/LIB_PTV09A-4020S-A104/PTV09A-4020S-A104/KiCad") (options "") (descr ""))
+	(lib (name "JZ100") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/LIB_JZ100/JZ100/KiCad") (options "") (descr ""))
+)
