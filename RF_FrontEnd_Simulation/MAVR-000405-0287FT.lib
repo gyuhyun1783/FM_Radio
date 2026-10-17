@@ -1,0 +1,45 @@
+* MAVR-000405-0287FT - LTspice native charge-capacitor revision 2
+* Revised 2026-10-11. UNOFFICIAL datasheet reconstruction, NOT MACOM model.
+* Source: MACOM MAVR-000400 Series Rev V6 pp.1-3
+* https://cdn.macom.com/datasheets/MAVR-000400%20Series.pdf
+* Same C-V table and integral as revision 1; LTspice if() syntax.
+* IMPORTANT: squares use **2. LTspice ^ is Boolean XOR, NOT power.
+* Function output unit: pC. Q= expression converts pC to coulombs via 1p.
+* Cjunction terminal order K,AI: special x=V(K)-V(AI)=reverse bias.
+* Valid scope: 25 C, instantaneous junction reverse voltage 0..22 V.
+* Outside range: constant endpoint C solely for numerical continuity.
+* NO forward conduction, avalanche, measured leakage, temperature model,
+* package L, inter-junction parasitics, or measured-device validation.
+* RS is inferred from Qmin=175 at 4V/50MHz using C=21.73pF.
+* Constant RS at other biases/frequencies remains an assumption.
+* RSTAB=1e12 is a numerical DC path, NOT a leakage-current model.
+* Table C(2)/C(20)=11.4937 conflicts with spec typical 7.5; table is used.
+* C(4)=21.73pF follows table, not spec nominal 22pF.
+* Pins A1,A2,K = SOT-23 pads 1,2,3. CS1/CS2 scale the two junctions.
+* See README_KO.md for exact simulator versions, tests and limitations.
+
+.func mavr405_qpc(u) {if(u<0,69.45*u,
++ if(u<1,(0+69.45*(u-0)-10.99*(u-0)**2),
++ if(u<2,(58.46+47.47*(u-1)-5.46*(u-1)**2),
++ if(u<3,(100.47+36.55*(u-2)-3.99*(u-2)**2),
++ if(u<4,(133.03+28.57*(u-3)-3.42*(u-3)**2),
++ if(u<5,(158.18+21.73*(u-4)-2.89*(u-4)**2),
++ if(u<6,(177.02+15.95*(u-5)-2.11*(u-5)**2),
++ if(u<8,(190.86+11.73*(u-6)-1.155*(u-6)**2),
++ if(u<10,(209.7+7.11*(u-8)-0.435*(u-8)**2),
++ if(u<12,(222.18+5.37*(u-10)-0.21*(u-10)**2),
++ if(u<15,(232.08+4.53*(u-12)-0.12*(u-12)**2),
++ if(u<20,(244.59+3.81*(u-15)-0.063*(u-15)**2),
++ if(u<22,(262.065+3.18*(u-20)-0.0175*(u-20)**2),
++ (268.355+3.11*(u-22)))))))))))))))}
+
+.subckt MAVR_000405_0287FT A1 A2 K params: CS1=1 CS2=1 RS=0.837051834025 RSTAB=1e12
+XJ1 A1 K MAVR_000405_JUNCTION CS={CS1} RS={RS} RSTAB={RSTAB}
+XJ2 A2 K MAVR_000405_JUNCTION CS={CS2} RS={RS} RSTAB={RSTAB}
+.ends MAVR_000405_0287FT
+
+.subckt MAVR_000405_JUNCTION A K params: CS=1 RS=0.837051834025 RSTAB=1e12
+Rseries A AI {RS}
+Rnumerical AI K {RSTAB}
+Cjunction K AI Q=1p*{CS}*mavr405_qpc(x)
+.ends MAVR_000405_JUNCTION
