@@ -1,0 +1,15 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 16 24 -16 -24
+SYMATTR Prefix X
+SYMATTR Value MAVR_000405_0287FT
+SYMATTR Description Dual Varactor Diode
+PIN -16 -16 RIGHT 8
+PINATTR PinName A1
+PINATTR SpiceOrder 1
+PIN -16 16 RIGHT 8
+PINATTR PinName A2
+PINATTR SpiceOrder 2
+PIN 16 0 LEFT 8
+PINATTR PinName K
+PINATTR SpiceOrder 3
