@@ -5,4 +5,7 @@
 	(lib (name "BFS17NTA") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/BFS17NTA/KiCADv6/2026-07-13_03-08-33.kicad_sym") (options "") (descr ""))
 	(lib (name "NJM2549RB2-TE2") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/ul_NJM2549RB2-TE2/KiCADv6/2026-07-06_13-45-26.kicad_sym") (options "") (descr ""))
 	(lib (name "WBC1__1TL") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/ul_WBC1-1TL/KiCADv6/2026-07-13_23-32-56.kicad_sym") (options "") (descr ""))
+	(lib (name "AD8343") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/AD8343ARUZ_REEL7/KiCADv6/2026-10-07_01-29-15.kicad_sym") (options "") (descr ""))
+	(lib (name "ETC1-1-13TR") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/ETC1_1_13TR/KiCADv6/2026-10-07_05-51-30.kicad_sym") (options "") (descr ""))
+	(lib (name "RFPC-SMA27-F") (type "KiCad") (uri "C:/Users/gyuhy/Downloads/RFPC_SMA27_F/RFPC-SMA27-F.kicad_sym") (options "") (descr ""))
 )

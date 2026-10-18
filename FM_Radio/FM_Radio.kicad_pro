@@ -273,48 +273,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "lib_symbol_mismatch|1270000|1003300|ad9507c0-849c-4542-b58b-f4d47e1271c4|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1270000|1574800|545457df-8d11-4fee-ba5b-8dd21878c82b|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1295400|1168400|46974a90-8ef5-4819-acb5-71a6e622abeb|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1498600|825500|f5387c6d-8437-4260-87fa-d48ad838465a|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1536700|762000|20d02865-9de2-4662-960c-3eb9d9064b89|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1612900|889000|a1a55629-3cb6-4300-ba0a-ffb5ee2d7ff7|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1714500|939800|78c45c2a-f8b3-47fb-a519-0f3c64c753a8|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|1803400|990600|0b2c91de-9604-4413-870a-6da832cc4af8|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|2273300|685800|595ccf8c-b3e3-419c-b488-b3f0d3543e1c|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
-        "lib_symbol_mismatch|774700|838200|af644cd3-8d79-4bea-a6f0-113f96d40e94|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -567,7 +526,7 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.2,
+        "clearance": 0.17,
         "name": "CLEAN_POWER",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
@@ -589,26 +548,6 @@
         "via_drill": 0.3
       },
       {
-        "clearance": 0.3,
-        "name": "RF_LINK",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.18,
-        "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.25
-      },
-      {
-        "clearance": 0.5,
-        "name": "RF_TANK",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
-        "tuning_profile": ""
-      },
-      {
         "clearance": 0.2,
         "name": "VIN_9V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
@@ -625,13 +564,26 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "POWER_5V",
+        "pattern": "/AUDIO_AMP/5V_Power"
+      },
+      {
+        "netclass": "CLEAN_POWER",
+        "pattern": "/IF_DET_IC/5V_SubClean"
+      },
+      {
+        "netclass": "CLEAN_POWER",
+        "pattern": "/POWER/5V_Clean"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../검토파일/Gerber/",
+      "plot": "../FM_Radio_1014/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -643,7 +595,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "..\\FM_Radio.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -735,6 +687,30 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -793,7 +769,7 @@
         "uuid": "3b8e2d58-659c-4272-b234-bb37ffa8ac83"
       }
     ],
-    "used_designators": "U1-6,L1-12,T1-2,#PWR1-72,C1-74,TP1-12,#FLG1-4,R1-37,FL1,Q1-4,LTCV10.7MA1-2,RV1-2,JP1-2,J1-2,D1-2,RN1",
+    "used_designators": "U1-7,L1-13,T1-5,#PWR1-83,C1-81,TP1-12,#FLG1-4,R1-41,FL1,Q1-4,LTCV10.7MA1-2,RV1-2,JP1-2,J1-4,D1-2,FB1,RN1,Z2A1,Z2B1,TR1",
     "variants": []
   },
   "sheets": [

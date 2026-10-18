@@ -1,0 +1,10 @@
+# KiCad local history contains a separate repository.
+/.history/
+/*-backups/
+
+# Temporary, lock, and backup files.
+*.bak
+*.tmp
+~*.lck
+Thumbs.db
+Desktop.ini

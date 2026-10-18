@@ -1,0 +1,27 @@
+** Drc report for FM_Radio.kicad_pcb **
+** Created on 2026-10-08T18:52:24 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 3 Footprint errors **
+[footprint_symbol_mismatch]: 값(T1)이 심볼 값(1:1)과 일치하지 않습니다
+    Local override; warning
+    @(73.8331 mm, 60.8300 mm): Footprint T1
+[footprint_symbol_mismatch]: 값(T2)이 심볼 값(1:1)과 일치하지 않습니다
+    Local override; warning
+    @(93.4500 mm, 69.2500 mm): Footprint T2
+[footprint_symbol_mismatch]: 값(T3)이 심볼 값(impedance 4:1)과 일치하지 않습니다
+    Local override; warning
+    @(98.0000 mm, 60.8000 mm): Footprint T3
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
