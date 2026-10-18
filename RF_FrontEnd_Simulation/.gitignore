@@ -1,6 +1,15 @@
-# Generated LTspice waveforms, FFT results, logs, and database files.
-# Keep circuit, netlist, model, symbol, include, and plot-setting files.
+# Generated LTspice waveforms, FFT results, logs, netlists, and database files.
+# Keep circuit, model, symbol, include, and plot-setting files.
 *.[rR][aA][wW]
 *.[fF][fF][tT]
 *.[lL][oO][gG]
+*.[nN][eE][tT]
 *.[dD][bB]
+
+# Temporary and backup files.
+*.bak
+*.tmp
+*.asc~
+*.plt~
+Thumbs.db
+Desktop.ini
