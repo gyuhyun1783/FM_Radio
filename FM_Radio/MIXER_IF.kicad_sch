@@ -3226,6 +3226,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 91.44) (xy 251.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "545b8d6c-f77c-4598-a83b-985b3100b21a")
+	)
+	(wire
+		(pts
 			(xy 116.84 124.46) (xy 119.38 124.46)
 		)
 		(stroke
@@ -3666,7 +3676,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 91.44) (xy 251.46 91.44)
+			(xy 265.43 91.44) (xy 261.62 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3717,7 +3727,7 @@
 	)
 	(hierarchical_label "IF_10M7_RAW"
 		(shape output)
-		(at 255.27 91.44 0)
+		(at 265.43 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5339,6 +5349,86 @@
 			(project "FM_Radio"
 				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83/b3bcc3ba-a8c5-41ef-9bfb-064f85326f86"
 					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 259.08 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8305c828-eabe-42e5-b581-356208da8d7e")
+		(property "Reference" "R21"
+			(at 259.08 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0(232)"
+			(at 259.08 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 259.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 259.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a7c9d9c8-3e89-4925-a789-1ad4e913a344")
+		)
+		(pin "1"
+			(uuid "02eb9867-12c4-4818-aa6f-0a6aed7b4b24")
+		)
+		(instances
+			(project "FM_Radio"
+				(path "/3b8e2d58-659c-4272-b234-bb37ffa8ac83/b3bcc3ba-a8c5-41ef-9bfb-064f85326f86"
+					(reference "R21")
 					(unit 1)
 				)
 			)
